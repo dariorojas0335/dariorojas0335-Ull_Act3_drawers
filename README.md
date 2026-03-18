@@ -1,16 +1,17 @@
-# myapp
+Lenguaje Dart, crear un drawer con cuatro opciones 
+encabezado: imagen avatar del negocio, desde loa red, nombre empresa "Dario´s Buildings" , dirección, teléfono, correo,
+Listile: icono, texto y acción para abrir  pagina según opción de listile, (proyectos, materiales, empleados, clientes )
+En cada pagina una imagen centrada de 200x200 desde la red  (desde github)
+Utilizar rutas nombradas para navegar entre paginas desde el drawer (rutas nombradas.
 
-A new Flutter project.
+El encabezado en color Verde . Generar todos los codigos necesarios para que funcione. Al inicio muestrame la estructura de los archivos de este proyecto.
 
-## Getting Started
+![alt text](image.png)
 
-This project is a starting point for a Flutter application.
+![alt text](image-1.png)
 
-A few resources to get you started if this is your first Flutter project:
+![alt text](image-2.png)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+![alt text](image-3.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![alt text](image-4.png)
